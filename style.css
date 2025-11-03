@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(180deg, #041e28, #032830);
+  color: #fff;
+  min-height: 100vh;
+}
+
+/* Navigation Bar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+}
+
+.logo {
+  font-size: 1.7em;
+  font-weight: 700;
+  color: #00ffff;
+  letter-spacing: 1.5px;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #bfbfbf;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #00ffff;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  margin-top: 10%;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  color: #fff;
+}
+
+.hero h1 span {
+  color: #00ffff;
+}
+
+.hero p {
+  margin-top: 10px;
+  color: #ccc;
+  font-size: 1em;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #00bfff;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #009acd;
+  transform: scale(1.05);
+}
+
+/* Resume Section */
+.resume-container {
+  max-width: 900px;
+  margin: 80px auto;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.1);
+  line-height: 1.8;
+}
+
+.resume-container h2 {
+  color: #00ffff;
+  margin-bottom: 10px;
+  font-size: 1.5em;
+}
+
+.resume-container ul {
+  margin-bottom: 25px;
+  margin-left: 20px;
+}
+
+/* Biodata Page */
+.biodata-container {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  color: #fff;
+  font-size: 18px;
+}
+
+.biodata-container h2 {
+  color: #00ffff;
+  font-size: 32px;
+  margin-bottom: 25px;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.biodata-container table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+}
+
+.biodata-container th,
+.biodata-container td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.biodata-container th {
+  color: #00ffff;
+  width: 250px;
+  font-weight: 600;
+}
+
+.biodata-container td {
+  color: #e0e0e0;
+}
+
+.biodata-container tr:hover {
+  background: rgba(0, 255, 255, 0.08);
+  transition: 0.3s;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  color: #aaa;
+  font-size: 0.9em;
+}
